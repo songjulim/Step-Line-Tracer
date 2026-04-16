@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/Compiler/
+!/Compiler/**
+!/include/
+!/include/**
+!/main/
+!/main/**
